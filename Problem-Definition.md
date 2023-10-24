@@ -4,7 +4,7 @@
 
 Problem Definition
 --
-Design a path memorizing bot, which must be light weight and handy and can be operated via bluetooth, and  have capabilitis of obstacle detection and avoidence to obstacles and it can atain a speed of 0.1 m/s^2 and can travel atleast 25 meters and it must have the capability to recall it's own path that is able to return to it's origin, and can travel on both hard and smooth surfaces and the time constraint for this project is 2 weeks and the budget constraint is 6000 INR.
+Desing a path memorizing machine which must be fast i.e it can travel at the minimum speed of 0.1 m\s and shoud be portable,light in weight and it must be handy i.e                                   it weight must be atmost 2 kg and the dimensions of it must be atmost 2ft*2ft*2ft and it must operated semiatomatic (it must be built such that it can be operated via remote and also with the bluetooth module),the machine must have the avoidence capabilities and can retrace its own path with all this the machine must travel atleast 25 metres . The budget  and the time constraint fo this project is 6000rs and 3 months respectively.
 
 
 
