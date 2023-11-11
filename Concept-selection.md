@@ -10,7 +10,7 @@
 |Score(-)| | |-17|-26|-18|
 |Total score| | |-4|-26|-4|
 
-# B.justifications
+# B.Justifications
 
 |Deisgn.No|Objective|Score Allocated|justification|
 |---------|---------|---------------|-------------|
