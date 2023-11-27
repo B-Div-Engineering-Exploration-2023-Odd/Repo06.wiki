@@ -1,0 +1,6 @@
+|SI.NO|LINKS|CONTENT|
+|-----|-----|-------|
+|1.|https://www.etechnophiles.com/how-to-make-a-path-memorizing-robot-using-arduino/#google_vignette|when we switch on the aurdino from the pc with the codes it start memeorizing the instructions(forward, backward)etc, until we click a stop button, and also it start retracing its part|
+|2.|https://robu.in/ir-sensor-working/#What%20ls%20An%20IR%20Sensor|IR sensor is an electronic device, that emmits the light in order to sence some objects of the surroundings. an IR sensor can measure the heat of an object as well as detect the motion. it consits of an IR LED and IR photodiode together they are called photocoupler |
+|3.|https://www.electronicshub.org/bluetooth-controlled-robot-ug-arduino/|bluetooth controlled robot using arduino,HC-05 bluetooth module and L298N motor driver module. on the other end of the bluetooth communication, we will be using a smart phone and a simple android app to control the bot|
+|4.|https://maker.pro/arduino/projects/how-to-build-an-arduino-based-maze-solving-robot|the maze solving robot also known as micro mouse is deisgned to find a path without any assistances or help. As a type of autonomus robot, it has to decode the path on its own to solve the maze succesfully|
